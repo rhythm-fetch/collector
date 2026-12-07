@@ -37,7 +37,7 @@ concurrency:
 env:
   # The Hiyabye/Rhythm main commit the collector is built from. Production
   # changes only when this moves (user decision, 2026-11-18).
-  RHYTHM_REF: 05e94b16b13b8843af2a7910075ebec2bfb4d68d
+  RHYTHM_REF: ed9f0b6d66994640afdc92046a9959665d2e4a2e
 
 jobs:
   collect:
